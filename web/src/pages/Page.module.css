@@ -1,0 +1,150 @@
+.hero {
+  padding: var(--space-7) var(--space-5);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-night);
+  color: var(--color-on-dark);
+  text-align: center;
+}
+
+.hero p {
+  max-width: var(--text-max-width);
+  margin: var(--space-4) auto 0;
+  font-size: var(--text-lg);
+}
+
+.eyebrow {
+  color: var(--color-accent);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: var(--text-sm);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-6);
+}
+
+.heroActionSecondary {
+  border-color: var(--color-on-dark);
+  color: var(--color-on-dark);
+}
+
+.section {
+  margin-top: var(--space-7);
+}
+
+.lead {
+  margin-top: var(--space-2);
+  max-width: var(--text-max-width);
+  color: var(--color-text-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-5);
+  margin-top: var(--space-5);
+  list-style: none;
+  padding: 0;
+}
+
+.detailImage {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  max-height: 26rem;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-alt);
+}
+
+.facts dt {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.facts dd {
+  font-weight: var(--weight-semibold);
+}
+
+.list {
+  margin-top: var(--space-3);
+  padding-left: var(--space-5);
+}
+
+.list li + li {
+  margin-top: var(--space-2);
+}
+
+.dayTitle {
+  font-weight: var(--weight-semibold);
+}
+
+.narrow {
+  max-width: var(--text-max-width);
+}
+
+.form {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.field label {
+  font-weight: var(--weight-semibold);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.thanks {
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border-left: var(--space-1) solid var(--color-secondary);
+  background-color: var(--color-surface-alt);
+}
+
+.lost {
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+}
+
+.lost p {
+  margin-top: var(--space-3);
+}
+
+.snowflake {
+  font-size: var(--text-3xl);
+  color: var(--color-secondary);
+}
