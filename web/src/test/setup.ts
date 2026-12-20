@@ -1,6 +1,9 @@
 import '@testing-library/jest-dom/vitest'
-import { afterEach } from 'vitest'
+import { afterEach, vi } from 'vitest'
 import { cleanup } from '@testing-library/react'
+
+// jsdom has no scrolling; <ScrollRestoration/> calls window.scrollTo on every navigation.
+window.scrollTo = vi.fn() as unknown as typeof window.scrollTo
 
 afterEach(() => {
   cleanup()
