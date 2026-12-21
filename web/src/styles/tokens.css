@@ -37,6 +37,7 @@
   --color-focus: var(--color-gold);
   --color-on-dark: var(--color-snow);
   --color-on-primary: var(--color-snow);
+  --color-flake: var(--color-night-soft); /* snowfall flakes, drawn at opacity 0.15–0.35 */
 
   /* Fonts */
   --font-heading: 'Fraunces', Georgia, 'Times New Roman', serif;
